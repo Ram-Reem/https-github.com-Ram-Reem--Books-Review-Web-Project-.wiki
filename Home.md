@@ -4,7 +4,9 @@
 The Magic Books website is a system designed to provide users with a seamless experience in exploring, reviewing, and interacting with a collection of books. Users can log in, view a list of books, add reviews, and delete their reviews. The website is built using HTML, CSS, Bootstrap, JavaScript, Node.js, Express, and MongoDB.
 
 ## Flow Chart
-You can include a flow chart here to visualize the flow of your web project.
+This is the flow of the website:
+![image](https://github.com/user-attachments/assets/a4af5643-5daa-41a9-b154-35408e40f611)
+
 
 ## Setup
 To run this web project locally, follow these steps:
