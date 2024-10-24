@@ -44,8 +44,8 @@ Outline any future enhancements or features that you plan to implement in the pr
 
 ## Resources
 - Title: YouTube Video
-  Description: This resource is a YouTube video that provides valuable information on [Full Stack Web Development for Beginners]
-  Link: [https://www.youtube.com/watch?v=nu_pCVPKzTk]
+-  Description: This resource is a YouTube video that provides valuable information on [Full Stack Web Development for Beginners]
+- Link: [https://www.youtube.com/watch?v=nu_pCVPKzTk]
 
 ## Team Members
 - Fatimah Abdullah (backend developer)                 
