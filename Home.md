@@ -50,6 +50,10 @@ Goals of the Books Review Web Project:
 ### Login page:
 ![image](https://github.com/user-attachments/assets/a3e22fcc-8edd-4d83-b8c2-6b096977d5fe)
 
+### Reviews page:
+![image](https://github.com/user-attachments/assets/25565fb8-026f-4aa2-bfbb-79a25fa5eba5)
+
+
 
 
 ## Future Work
