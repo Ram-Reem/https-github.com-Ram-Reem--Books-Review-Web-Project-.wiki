@@ -51,7 +51,8 @@ Goals of the Books Review Web Project:
 ![image](https://github.com/user-attachments/assets/a3e22fcc-8edd-4d83-b8c2-6b096977d5fe)
 
 ### Reviews page:
-![image](https://github.com/user-attachments/assets/25565fb8-026f-4aa2-bfbb-79a25fa5eba5)
+![image](https://github.com/user-attachments/assets/59f0e430-50c9-4878-a503-e4eb379d6775)
+
 
 
 
