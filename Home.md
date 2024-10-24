@@ -1,7 +1,7 @@
 # Books Review Web Project
 
 ## Overview
-This project is a web application for reviewing books. Users can log in, view a list of books, add reviews, and delete their reviews. The application is built using HTML, CSS, Bootstrap, JavaScript, Node.js, Express, and MongoDB.
+The Magic Books website is a system designed to provide users with a seamless experience in exploring, reviewing, and interacting with a collection of books. Users can log in, view a list of books, add reviews, and delete their reviews. The website is built using HTML, CSS, Bootstrap, JavaScript, Node.js, Express, and MongoDB.
 
 ## Flow Chart
 You can include a flow chart here to visualize the flow of your web project.
@@ -34,7 +34,12 @@ By following these steps, you should be able to run the web project locally on y
 - MongoDB: A database used for storing and managing data.
 
 ## Goals
-Describe the main goals and objectives of your Books Review Web Project.
+Goals of the Books Review Web Project:
+- Book Discovery: Enable users to discover new books easily.
+- User Reviews: Allow users to share detailed reviews and feedback.
+- Community Engagement: Foster a community for book lovers to interact and share recommendations.
+- Accessibility: Ensure the platform is accessible and user-friendly on all devices.
+- Continuous Improvement: Gather feedback and continuously improve the platform based on user input
 
 ## Screenshots
 ### Home page:
@@ -53,9 +58,9 @@ Expand book details to include additional information such as publication year, 
 - User Interactions:
 Implement features like liking reviews, following users, and creating reading lists to enhance user engagement.
 ## Resources
-- Title: YouTube Video
--  Description: This resource is a YouTube video that provides valuable information on [Full Stack Web Development for Beginners]
-- Link: [https://www.youtube.com/watch?v=nu_pCVPKzTk]
+- Title: YouTube Video 
+  Description: This resource is a YouTube video that provides valuable information on [Full Stack Web Development for Beginners]
+  Link: [https://www.youtube.com/watch?v=nu_pCVPKzTk]
 
 ## Team Members
 - Fatimah Abdullah (backend developer)                 
