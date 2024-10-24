@@ -1,7 +1,7 @@
 # Books Review Web Project
 
 ## Overview
-Your project overview goes here. Describe what the project is about and its main goals.
+This project is a web application for reviewing books. Users can log in, view a list of books, add reviews, and delete their reviews. The application is built using HTML, CSS, Bootstrap, JavaScript, Node.js, Express, and MongoDB.
 
 ## Flow Chart
 You can include a flow chart here to visualize the flow of your web project.
