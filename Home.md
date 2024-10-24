@@ -40,8 +40,12 @@ Describe the main goals and objectives of your Books Review Web Project.
 Include some screenshots of your web project to give readers a visual representation.
 
 ## Future Work
-Outline any future enhancements or features that you plan to implement in the project.
-
+- Book Categories:
+Introduce categories or genres for books to help users navigate and discover new titles more efficiently.
+- Book Details:
+Expand book details to include additional information such as publication year, genre, ISBN, and cover images.
+- User Interactions:
+Implement features like liking reviews, following users, and creating reading lists to enhance user engagement.
 ## Resources
 - Title: YouTube Video
 -  Description: This resource is a YouTube video that provides valuable information on [Full Stack Web Development for Beginners]
