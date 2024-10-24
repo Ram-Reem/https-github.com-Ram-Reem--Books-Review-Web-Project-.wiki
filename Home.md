@@ -37,7 +37,9 @@ By following these steps, you should be able to run the web project locally on y
 Describe the main goals and objectives of your Books Review Web Project.
 
 ## Screenshots
-Include some screenshots of your web project to give readers a visual representation.
+### Home page:
+![image](https://github.com/user-attachments/assets/692faa4e-ad61-4667-8569-a07c57ecf32a)
+
 
 ## Future Work
 - Book Categories:
