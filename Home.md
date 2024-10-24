@@ -1,0 +1,54 @@
+# Books Review Web Project
+
+## Overview
+Your project overview goes here. Describe what the project is about and its main goals.
+
+## Flow Chart
+You can include a flow chart here to visualize the flow of your web project.
+
+## Setup
+To run this web project locally, follow these steps:
+
+### Prerequisites
+- Make sure you have Node.js installed on your machine.
+- Ensure you have MongoDB set up and running locally.
+
+### Steps
+1. Clone the project repository from [GitHub](link-to-repository).
+2. Navigate to the project directory in your terminal.
+3. Install the project dependencies by running: npm install.
+4. Start the Node.js server by running: node server.js
+5. Access the project in your web browser at `http://localhost:5000`.
+
+### Additional Configuration
+- If the project requires any additional setup or configuration steps, provide them here.
+
+By following these steps, you should be able to run the web project locally on your machine.
+
+## Technologies Used
+- HTML: Used for structuring the web pages.
+- CSS: Used for styling and designing the layout of the web pages.
+- JavaScript: Used for implementing interactivity and dynamic behavior on the website.
+- Node.js: Used for server-side JavaScript programming.
+- Express: A Node.js web application framework used for building APIs and web applications.
+- MongoDB: A database used for storing and managing data.
+
+## Goals
+Describe the main goals and objectives of your Books Review Web Project.
+
+## Screenshots
+Include some screenshots of your web project to give readers a visual representation.
+
+## Future Work
+Outline any future enhancements or features that you plan to implement in the project.
+
+## Resources
+- Title: YouTube Video
+  Description: This resource is a YouTube video that provides valuable information on [Full Stack Web Development for Beginners]
+  Link: [https://www.youtube.com/watch?v=nu_pCVPKzTk]
+
+## Team Members
+- Fatimah Abdullah (backend developer)                 
+- Ghala Mohammed   (frontend developer)                                      
+- Ohoud Nefea      (frontend developer)                              
+- Reem Ali         (backend developer)                                                     
